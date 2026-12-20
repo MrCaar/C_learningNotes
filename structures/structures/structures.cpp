@@ -34,7 +34,7 @@ int main()
     vektor y = { 3,7 };
 
     vektor toplam = topla(x,y);
-    printf("iki vektorun toplami: %.0f + %f\n", toplam.i, toplam.j);
+    printf("iki vektorun toplami: (%g, %g)\n", toplam.i, toplam.j);
 
     return 0;
 }

@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DC7E64B7-6868-4C24-9DDB-9B50FF6FB9EC}|structures\\structures.vcxproj|C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\structures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{DC7E64B7-6868-4C24-9DDB-9B50FF6FB9EC}|structures\\structures.vcxproj|solutionrelative:structures\\structures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DC7E64B7-6868-4C24-9DDB-9B50FF6FB9EC}|structures\\structures.vcxproj|C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\typedefLearn.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{DC7E64B7-6868-4C24-9DDB-9B50FF6FB9EC}|structures\\structures.vcxproj|solutionrelative:structures\\typedefLearn.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E64B7-6868-4C24-9DDB-9B50FF6FB9EC}|structures\\structures.vcxproj|C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\structures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DC7E64B7-6868-4C24-9DDB-9B50FF6FB9EC}|structures\\structures.vcxproj|solutionrelative:structures\\structures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,7 +30,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "typedefLearn.cpp",
               "DocumentMoniker": "C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\typedefLearn.cpp",
               "RelativeDocumentMoniker": "structures\\typedefLearn.cpp",
@@ -43,13 +43,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "structures.cpp",
               "DocumentMoniker": "C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\structures.cpp",
               "RelativeDocumentMoniker": "structures\\structures.cpp",
-              "ToolTip": "C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\structures.cpp*",
-              "RelativeToolTip": "structures\\structures.cpp*",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAiwCsAAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\structures.cpp",
+              "RelativeToolTip": "structures\\structures.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-20T10:58:22.255Z",
               "EditorCaption": ""
