@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E64B7-6868-4C24-9DDB-9B50FF6FB9EC}|structures\\structures.vcxproj|C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\structures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DC7E64B7-6868-4C24-9DDB-9B50FF6FB9EC}|structures\\structures.vcxproj|solutionrelative:structures\\structures.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7E64B7-6868-4C24-9DDB-9B50FF6FB9EC}|structures\\structures.vcxproj|C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\typedefLearn.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DC7E64B7-6868-4C24-9DDB-9B50FF6FB9EC}|structures\\structures.vcxproj|solutionrelative:structures\\typedefLearn.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "typedefLearn.cpp",
+              "DocumentMoniker": "C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\typedefLearn.cpp",
+              "RelativeDocumentMoniker": "structures\\typedefLearn.cpp",
+              "ToolTip": "C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\typedefLearn.cpp",
+              "RelativeToolTip": "structures\\typedefLearn.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-20T14:28:52.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "structures.cpp",
+              "DocumentMoniker": "C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\structures.cpp",
+              "RelativeDocumentMoniker": "structures\\structures.cpp",
+              "ToolTip": "C:\\Users\\Mr.Caar\\Documents\\C_learningNotes\\structures\\structures\\structures.cpp",
+              "RelativeToolTip": "structures\\structures.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-20T10:58:22.255Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
